@@ -1,0 +1,69 @@
+/* Skip link */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 10px;
+  background-color: black;
+  color: white;
+  padding: 8px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* Navegación con FLEX */
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  background-color: #333;
+  list-style: none;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px;
+}
+
+/* Hover */
+nav a:hover {
+  background-color: #555;
+  transition: 0.3s;
+}
+
+/* Imágenes - modelo de caja */
+img {
+  border: 3px solid #444;
+  padding: 5px;
+  border-radius: 10px;
+  max-width: 100%;
+}
+
+/* GRID */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+/* nth-child */
+.galeria img:nth-child(odd) {
+  border-radius: 50%;
+}
+
+/* Footer */
+footer {
+  background-color: #eee;
+  text-align: center;
+  padding: 10px;
+}
